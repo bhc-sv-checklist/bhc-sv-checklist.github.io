@@ -1,2 +1,8 @@
-# bhc-sv-checklist.github.io
-현장 체크리스트 
+# 매장현장체크리스트
+
+다이닝브랜즈그룹 SV 현장 체크리스트(A안 상세형 · B안 간결형) 휴대폰 앱입니다. (made by J.G)
+
+- 링크: https://bhc-sv-checklist.github.io/
+- 교육게임 앱(jgpower1.github.io)과 주소가 달라야 폰·태블릿에 '매장현장체크리스트' 아이콘으로 따로 설치돼서, 이 주소로 옮겼어요.
+- 예전 주소 https://jgpower1.github.io/sv-checklist/ 로 들어오면 그 휴대폰에 적어 둔 내용을 가지고 여기로 넘어옵니다.
+- 매출 기록은 '매장현장체크리스트 매출기록' 구글 시트로만 갑니다(교육게임 시트와 따로).
